@@ -1,0 +1,187 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #ff7b00;
+  color: rgb(255, 254, 254);
+  padding: 1em 0;
+  text-align: center;
+}
+
+nav a {
+  color: rgb(244, 237, 237);
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+.task {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(255, 0, 0, 0.1);
+  margin: 10px auto;
+  padding: 15px;
+  width: 80%;
+  max-width: 600px;
+}
+
+.about img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+button {
+  background: #fc7500;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e78700;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+
+img {
+  width: 200px; /* або 150px, як тобі треба */
+  height: auto; /* автоматично підлаштовує висоту */
+  border-radius: 10px; /* необов’язково, але красиво */
+}
+
+
+.accordion {
+  width: 80%;
+  margin: 20px auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.accordion-item {
+  border-bottom: 1px solid #ddd;
+}
+
+.accordion-header {
+  background-color: #0078D7;
+  color: white;
+  width: 100%;
+  text-align: left;
+  padding: 15px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s;
+}
+
+.accordion-header:hover {
+  background-color: #005fa3;
+}
+
+.accordion-content {
+  background: #f9f9f9;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  padding: 0 15px;
+}
+
+.accordion-content p, .accordion-content img, .accordion-content embed {
+  margin: 15px 0;
+  width: 100%;
+  border-radius: 10px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 80%;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  resize: none;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+/* 1. Скидання стандартних відступів 
+   2. Використання Flexbox для вертикальної орієнтації
+*/
+body {
+    margin: 0;
+    padding: 0;
+    display: flex; /* Увімкнути Flexbox */
+    flex-direction: column; /* Розташувати елементи вертикально */
+    min-height: 100vh; /* Висота тіла сторінки не менше висоти вікна перегляду */
+}
+
+/* 2. Дозволити основному контенту зайняти весь простір, що залишився 
+*/
+main {
+    flex-grow: 1; /* Основний контент розширюється, заповнюючи вільне місце */
+    /* Додайте внутрішні відступи, щоб контент не прилипав до країв */
+    padding-bottom: 50px; 
+}
+
+/* 3. Стилізація самого футера (за бажанням)
+*/
+footer {
+    width: 100%; /* Гарантує повну ширину */
+    padding: 20px 0;
+    text-align: center;
+    background-color: #f0f0f0; /* Світлий фон для прикладу */
+    border-top: 1px solid #ccc;
+}
+footer {
+    position: fixed; /* Фіксує елемент відносно вікна перегляду */
+    bottom: 0; /* Прикріплює до нижнього краю */
+    left: 0; /* Прикріплює до лівого краю */
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    background-color: #f77801; /* Темний фон для прикладу */
+    color: white;
+    z-index: 1000; /* Гарантує, що футер буде поверх іншого контенту */
+}
+body {
+    margin-bottom: 60px; /* Висота футера + невеликий запас */
+}
